@@ -41,6 +41,9 @@ describe('theme suggestions', () => {
     expect(labels('Atraxa')).not.toContain('Flyers');
     expect(labels('Tymna')).not.toContain('Lifegain');
   });
+  test('mentioning "a land card" is not a landfall theme', () => {
+    expect(labels('Thrasios')).not.toContain('Landfall');
+  });
   test('"whenever you cast a <type> spell" is not spellslinger', () => {
     expect(labels('Edgar Markov')).not.toContain('Spell payoffs');
     expect(labels('Sram')).not.toContain('Spell payoffs');

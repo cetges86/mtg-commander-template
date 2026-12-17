@@ -121,7 +121,8 @@ const THEMES: ThemeRule[] = [
     ],
   },
   {
-    test: /\blandfall\b|\blands? enters?\b|\badditional land\b|\bland cards?\b/,
+    // Not plain "land card": Thrasios's "if it's a land card" isn't a lands deck.
+    test: /\blandfall\b|\blands? (?:you control )?enters?\b|\badditional lands?\b|\bland cards? from your graveyard\b/,
     suggestions: [
       { label: 'Landfall', query: 'o:landfall', why: 'Your commander cares about lands entering.' },
       { label: 'Extra land drops', query: 'o:"play an additional land" or o:"play two additional lands"', why: 'Play more lands each turn.' },
