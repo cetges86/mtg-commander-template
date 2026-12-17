@@ -68,7 +68,7 @@ export function CardModal({ card, entry, flags, onClose, onMove, onToggleTag, on
           {entry && onMove && onToggleTag && (
             <>
               <h4>Counts toward</h4>
-              <div className="seg">
+              <div className="choices">
                 {CATEGORIES.map((c) => (
                   <button
                     key={c.id}

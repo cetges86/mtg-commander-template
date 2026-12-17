@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import type { Card } from '../types';
-import { edhrecUrl, roleSearches, themeSuggestions, type Suggestion } from '../lib/commanderIdeas';
+import { roleSearches, themeSuggestions, type Suggestion } from '../lib/commanderIdeas';
 import { fetchCreatureTypes } from '../lib/scryfall';
 
 interface Props {
@@ -39,15 +39,12 @@ export function CommanderIdeas({ commanders, colorIdentity, onSearch }: Props) {
 
   const themes = useMemo(() => themeSuggestions(commanders, creatureTypes), [commanders, creatureTypes]);
   const roles = useMemo(() => roleSearches(colorIdentity), [colorIdentity]);
-  const names = commanders.map((c) => c.name.split(' // ')[0]).join(' & ');
 
   return (
     <div className="ideas">
       <div className="ideas-head">
         <span className="idea-label">Ideas for this commander</span>
-        <a className="btn edhrec" href={edhrecUrl(commanders)} target="_blank" rel="noreferrer" title={`Popular cards and themes for ${names} on EDHREC`}>
-          See {names} on EDHREC ↗
-        </a>
+        <span className="hint">Each runs a search in your colors, most popular first.</span>
       </div>
       <div className="idea-group">
         <span className="idea-sub">Fits your commander</span>
@@ -61,10 +58,6 @@ export function CommanderIdeas({ commanders, colorIdentity, onSearch }: Props) {
         <span className="idea-sub">Staples by role</span>
         <Chips items={roles} onSearch={onSearch} />
       </div>
-      <p className="hint">
-        Each chip runs a Scryfall search limited to your colors and sorted by popularity on EDHREC. You can
-        edit the search afterwards.
-      </p>
     </div>
   );
 }

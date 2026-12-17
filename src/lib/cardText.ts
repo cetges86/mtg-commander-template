@@ -84,7 +84,7 @@ export function colorKey(card: Card): string {
 /** Trim a raw Scryfall card object to the fields the app stores. */
 export function trimCard(raw: any): Card {
   const pickImages = (u: any): ImageUris | undefined =>
-    u ? { small: u.small, normal: u.normal, large: u.large } : undefined;
+    u ? { small: u.small, normal: u.normal, large: u.large, art_crop: u.art_crop } : undefined;
   return {
     id: raw.id,
     oracle_id: raw.oracle_id,

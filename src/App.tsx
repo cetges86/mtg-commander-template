@@ -10,6 +10,7 @@ import { Board } from './components/Board';
 import { Sidebar } from './components/Sidebar';
 import { CardModal } from './components/CardModal';
 import { ExportModal } from './components/ExportModal';
+import { Icon } from './components/Icon';
 
 const GROUPS: { id: GroupBy; label: string }[] = [
   { id: 'template', label: 'Template' },
@@ -49,39 +50,40 @@ export default function App() {
     <div className="app">
       <header className="topbar">
         <div className="brand">
-          <img src="./favicon.svg" alt="" width={26} height={26} />
+          <img src="./favicon.svg" alt="" width={22} height={22} />
           <span>Commander Template</span>
         </div>
+        <span className="crumb-sep" aria-hidden="true">/</span>
         <div className="deck-controls">
-          <select value={deck.id} onChange={(e) => api.selectDeck(e.target.value)} aria-label="Choose deck">
-            {api.decks.map((d) => (
-              <option key={d.id} value={d.id}>
-                {d.name || 'Untitled deck'}
-              </option>
-            ))}
-          </select>
-          <input
-            className="deck-name"
-            value={deck.name}
-            onChange={(e) => api.renameDeck(e.target.value)}
-            aria-label="Deck name"
-          />
-          <button className="btn" onClick={api.createDeck}>
-            New deck
+          <label className="deck-switch">
+            <select value={deck.id} onChange={(e) => api.selectDeck(e.target.value)} aria-label="Switch deck">
+              {api.decks.map((d) => (
+                <option key={d.id} value={d.id}>
+                  {d.name || 'Untitled deck'}
+                </option>
+              ))}
+            </select>
+            <Icon name="chevron" size={14} />
+          </label>
+          <button className="btn ghost icon-only" onClick={api.createDeck} title="New deck" aria-label="New deck">
+            <Icon name="plus" />
           </button>
           <button
-            className="btn"
+            className="btn ghost icon-only"
+            title="Delete deck"
+            aria-label="Delete deck"
             onClick={() => confirm(`Delete "${deck.name}"? This can't be undone.`) && api.deleteDeck()}
           >
-            Delete
+            <Icon name="trash" />
           </button>
         </div>
         <div className="top-right">
           <span className={`total total-${totalState}`} title="Commander decks are exactly 100 cards, including the commander">
+            <span className="total-dot" />
             {total} / {DECK_SIZE}
           </span>
           <button className="btn primary" onClick={() => setExporting(true)}>
-            Export
+            <Icon name="export" /> Export
           </button>
         </div>
       </header>
@@ -92,6 +94,13 @@ export default function App() {
 
       <div className="layout">
         <main>
+          <input
+            className="deck-title"
+            value={deck.name}
+            placeholder="Untitled deck"
+            onChange={(e) => api.renameDeck(e.target.value)}
+            aria-label="Deck name"
+          />
           <CommanderPanel
             commanders={deck.commanders}
             colorIdentity={validation.colorIdentity}
@@ -114,16 +123,18 @@ export default function App() {
           </div>
 
           <div className="toolbar">
-            <div className="seg" role="group" aria-label="Group by">
-              <span className="seg-label">Group</span>
-              {GROUPS.map((g) => (
-                <button key={g.id} className={groupBy === g.id ? 'active' : ''} onClick={() => setGroupBy(g.id)}>
-                  {g.label}
-                </button>
-              ))}
+            <div className="control">
+              <span className="control-label">Group</span>
+              <div className="seg" role="group" aria-label="Group by">
+                {GROUPS.map((g) => (
+                  <button key={g.id} className={groupBy === g.id ? 'active' : ''} onClick={() => setGroupBy(g.id)}>
+                    {g.label}
+                  </button>
+                ))}
+              </div>
             </div>
-            <label className="sort">
-              Sort
+            <label className="control sort">
+              <span className="control-label">Sort</span>
               <select value={sortBy} onChange={(e) => setSortBy(e.target.value as SortBy)}>
                 <option value="mv">Mana value</option>
                 <option value="name">Name</option>
@@ -131,17 +142,20 @@ export default function App() {
                 <option value="type">Card type</option>
               </select>
             </label>
-            <div className="seg" role="group" aria-label="View">
-              {VIEWS.map((v) => (
-                <button key={v.id} className={view === v.id ? 'active' : ''} onClick={() => setView(v.id)}>
-                  {v.label}
-                </button>
-              ))}
+            <div className="control">
+              <span className="control-label">View</span>
+              <div className="seg" role="group" aria-label="View">
+                {VIEWS.map((v) => (
+                  <button key={v.id} className={view === v.id ? 'active' : ''} onClick={() => setView(v.id)}>
+                    {v.label}
+                  </button>
+                ))}
+              </div>
             </div>
             {groupBy === 'template' && (
-              <label className="check" title="Faded copies show cards that also fit a second category. They aren't counted twice.">
+              <label className="check switch" title="Faded copies show cards that also fit a second category. They aren't counted twice.">
                 <input type="checkbox" checked={showGhosts} onChange={(e) => setShowGhosts(e.target.checked)} />
-                Show cards in secondary categories
+                Show secondary fits
               </label>
             )}
           </div>
