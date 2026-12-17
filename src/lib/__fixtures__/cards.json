@@ -1,0 +1,1253 @@
+[
+ {
+  "id": "fc817e07-c1f3-469f-9cf7-0945dea7400f",
+  "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487",
+  "name": "Sol Ring",
+  "layout": "normal",
+  "mana_cost": "{1}",
+  "cmc": 1,
+  "type_line": "Artifact",
+  "oracle_text": "{T}: Add {C}{C}.",
+  "colors": [],
+  "color_identity": [],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "795df2ee-fbfc-4961-852c-e3ec50cc52da",
+  "oracle_id": "0bc7f093-bef0-4f1a-852c-4b75ebf54838",
+  "name": "Arcane Signet",
+  "layout": "normal",
+  "mana_cost": "{2}",
+  "cmc": 2,
+  "type_line": "Artifact",
+  "oracle_text": "{T}: Add one mana of any color in your commander's color identity.",
+  "colors": [],
+  "color_identity": [],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "a78f5d3f-74d6-4ec1-89c4-e24639d3f4ba",
+  "oracle_id": "8b755881-a72d-4e21-a369-d2924eb4585a",
+  "name": "Cultivate",
+  "layout": "normal",
+  "mana_cost": "{2}{G}",
+  "cmc": 3,
+  "type_line": "Sorcery",
+  "oracle_text": "Search your library for up to two basic land cards, reveal those cards, put one onto the battlefield tapped and the other into your hand, then shuffle.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "90c423cc-1264-4067-9c50-e7c88c68ef2d",
+  "oracle_id": "1593ea18-2f2f-4ab4-83fb-6ccc0bec8a90",
+  "name": "Kodama's Reach",
+  "layout": "normal",
+  "mana_cost": "{2}{G}",
+  "cmc": 3,
+  "type_line": "Sorcery — Arcane",
+  "oracle_text": "Search your library for up to two basic land cards, reveal those cards, put one onto the battlefield tapped and the other into your hand, then shuffle.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd",
+  "oracle_id": "68954295-54e3-4303-a6bc-fc4547a4e3a3",
+  "name": "Llanowar Elves",
+  "layout": "normal",
+  "mana_cost": "{G}",
+  "cmc": 1,
+  "type_line": "Creature — Elf Druid",
+  "oracle_text": "{T}: Add {G}.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "492c2f9a-51e7-4e0f-9899-23bf43ea988b",
+  "oracle_id": "d3a0b660-358c-41bd-9cd2-41fbf3491b1a",
+  "name": "Birds of Paradise",
+  "layout": "normal",
+  "mana_cost": "{G}",
+  "cmc": 1,
+  "type_line": "Creature — Bird",
+  "oracle_text": "Flying\n{T}: Add one mana of any color.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "keywords": [
+   "Flying"
+  ],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "099c081d-06ae-4ca5-ab3b-f70d01509258",
+  "oracle_id": "8539f295-5d58-4436-a73a-b9277c4c7795",
+  "name": "Rampant Growth",
+  "layout": "normal",
+  "mana_cost": "{1}{G}",
+  "cmc": 2,
+  "type_line": "Sorcery",
+  "oracle_text": "Search your library for a basic land card, put that card onto the battlefield tapped, then shuffle.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "9e2e3efb-75cb-430f-b9f4-cb58f3aeb91b",
+  "oracle_id": "697bcfe1-ecbf-42a1-bfc7-0766d48ca56b",
+  "name": "Dockside Extortionist",
+  "layout": "normal",
+  "mana_cost": "{1}{R}",
+  "cmc": 2,
+  "type_line": "Creature — Goblin Pirate",
+  "oracle_text": "When this creature enters, create X Treasure tokens, where X is the number of artifacts and enchantments your opponents control. (Treasure tokens are artifacts with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "keywords": [
+   "Treasure"
+  ],
+  "game_changer": false,
+  "legalities": {
+   "commander": "banned"
+  }
+ },
+ {
+  "id": "861b5889-0183-4bee-afeb-a4b2aa700a8e",
+  "oracle_id": "153376c9-dffd-458c-8ce3-a4c8269bc4e9",
+  "name": "Smothering Tithe",
+  "layout": "normal",
+  "mana_cost": "{3}{W}",
+  "cmc": 4,
+  "type_line": "Enchantment",
+  "oracle_text": "Whenever an opponent draws a card, that player may pay {2}. If the player doesn't, you create a Treasure token. (It's an artifact with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+  "colors": [
+   "W"
+  ],
+  "color_identity": [
+   "W"
+  ],
+  "keywords": [
+   "Treasure"
+  ],
+  "game_changer": true,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "188bd186-18f8-4e61-8f85-9487126a1c4d",
+  "oracle_id": "0c2841bb-038c-4fbf-8360-bc0a1522b58d",
+  "name": "Exploration",
+  "layout": "normal",
+  "mana_cost": "{G}",
+  "cmc": 1,
+  "type_line": "Enchantment",
+  "oracle_text": "You may play an additional land on each of your turns.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "99bf792f-963e-4509-8d3c-7db129c6a77f",
+  "oracle_id": "1b882a0e-0ede-4d1a-bd1a-9b7cffbcde8e",
+  "name": "Three Visits",
+  "layout": "normal",
+  "mana_cost": "{1}{G}",
+  "cmc": 2,
+  "type_line": "Sorcery",
+  "oracle_text": "Search your library for a Forest card, put it onto the battlefield, then shuffle.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "9f37c5b6-a59c-45cd-9a99-e9357fe9ea1b",
+  "oracle_id": "53236dd7-845a-444c-96d5-f41ed7325d8f",
+  "name": "Rhystic Study",
+  "layout": "normal",
+  "mana_cost": "{2}{U}",
+  "cmc": 3,
+  "type_line": "Enchantment",
+  "oracle_text": "Whenever an opponent casts a spell, you may draw a card unless that player pays {1}.",
+  "colors": [
+   "U"
+  ],
+  "color_identity": [
+   "U"
+  ],
+  "keywords": [],
+  "game_changer": true,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "40140991-cffa-4b52-9a25-37e9a8aa9ddd",
+  "oracle_id": "8a52f3c0-2552-4425-b2e3-5496eb2232a7",
+  "name": "Mystic Remora",
+  "layout": "normal",
+  "mana_cost": "{U}",
+  "cmc": 1,
+  "type_line": "Enchantment",
+  "oracle_text": "Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice it unless you pay its upkeep cost for each age counter on it.)\nWhenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}.",
+  "colors": [
+   "U"
+  ],
+  "color_identity": [
+   "U"
+  ],
+  "keywords": [
+   "Cumulative upkeep"
+  ],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "4e9c9e24-7f41-402c-b346-e553cee90c58",
+  "oracle_id": "7eff84f1-f772-497a-b350-bbc93d0230f7",
+  "name": "Harmonize",
+  "layout": "normal",
+  "mana_cost": "{2}{G}{G}",
+  "cmc": 4,
+  "type_line": "Sorcery",
+  "oracle_text": "Draw three cards.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "0784b6f0-9ebf-43d2-ba0f-a6bc93ba0c48",
+  "oracle_id": "ee579a32-a048-4335-b966-231ba731cdea",
+  "name": "Phyrexian Arena",
+  "layout": "normal",
+  "mana_cost": "{1}{B}{B}",
+  "cmc": 3,
+  "type_line": "Enchantment",
+  "oracle_text": "At the beginning of your upkeep, you draw a card and lose 1 life.",
+  "colors": [
+   "B"
+  ],
+  "color_identity": [
+   "B"
+  ],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "8c8f954b-0da2-412c-ad7a-86225bb330ea",
+  "oracle_id": "7ffae8f8-3006-4969-a339-6d30678f87ea",
+  "name": "Night's Whisper",
+  "layout": "normal",
+  "mana_cost": "{1}{B}",
+  "cmc": 2,
+  "type_line": "Sorcery",
+  "oracle_text": "You draw two cards and lose 2 life.",
+  "colors": [
+   "B"
+  ],
+  "color_identity": [
+   "B"
+  ],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "6e86ad39-2a90-466d-b188-056216429f4e",
+  "oracle_id": "ffac1923-99d0-48e6-b1e7-168e5c324a80",
+  "name": "Brainstone",
+  "layout": "normal",
+  "mana_cost": "{1}",
+  "cmc": 1,
+  "type_line": "Artifact",
+  "oracle_text": "{2}, {T}, Sacrifice this artifact: Draw three cards, then put two cards from your hand on top of your library in any order.",
+  "colors": [],
+  "color_identity": [],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "66444549-ad9b-49c6-a7c6-34e977c1085d",
+  "oracle_id": "e6555cca-e608-4c87-b835-9cd47fd1f543",
+  "name": "Tireless Tracker",
+  "layout": "normal",
+  "mana_cost": "{2}{G}",
+  "cmc": 3,
+  "type_line": "Creature — Human Scout",
+  "oracle_text": "Landfall — Whenever a land you control enters, investigate. (Create a Clue token. It's an artifact with \"{2}, Sacrifice this token: Draw a card.\")\nWhenever you sacrifice a Clue, put a +1/+1 counter on this creature.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "keywords": [
+   "Investigate",
+   "Landfall"
+  ],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "99e0c371-1024-4432-9fd9-3bc29c8d38e4",
+  "oracle_id": "0fd114c4-092b-4e28-b0dc-ef529f3bc73e",
+  "name": "Jeska's Will",
+  "layout": "normal",
+  "mana_cost": "{2}{R}",
+  "cmc": 3,
+  "type_line": "Sorcery",
+  "oracle_text": "Choose one. If you control a commander as you cast this spell, you may choose both instead.\n• Add {R} for each card in target opponent's hand.\n• Exile the top three cards of your library. You may play them this turn.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "keywords": [],
+  "game_changer": true,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "e1da8b79-249b-439a-a0ad-c8784bd716df",
+  "oracle_id": "65986c1b-8e51-4604-b685-d82fa7d1263a",
+  "name": "Skullclamp",
+  "layout": "normal",
+  "mana_cost": "{1}",
+  "cmc": 1,
+  "type_line": "Artifact — Equipment",
+  "oracle_text": "Equipped creature gets +1/-1.\nWhenever equipped creature dies, draw two cards.\nEquip {1}",
+  "colors": [],
+  "color_identity": [],
+  "keywords": [
+   "Equip"
+  ],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "f7e12477-d59f-442b-a678-1be746d0b7be",
+  "oracle_id": "b1544f21-7e98-461b-aed5-e748b0168c52",
+  "name": "Swords to Plowshares",
+  "layout": "normal",
+  "mana_cost": "{W}",
+  "cmc": 1,
+  "type_line": "Instant",
+  "oracle_text": "Exile target creature. Its controller gains life equal to its power.",
+  "colors": [
+   "W"
+  ],
+  "color_identity": [
+   "W"
+  ],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca",
+  "oracle_id": "d683d985-9888-4d21-8b5f-69e69ce4a03b",
+  "name": "Path to Exile",
+  "layout": "normal",
+  "mana_cost": "{W}",
+  "cmc": 1,
+  "type_line": "Instant",
+  "oracle_text": "Exile target creature. Its controller may search their library for a basic land card, put that card onto the battlefield tapped, then shuffle.",
+  "colors": [
+   "W"
+  ],
+  "color_identity": [
+   "W"
+  ],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "1929cf4b-0d18-4f7d-a631-621a378ff015",
+  "oracle_id": "7735eeba-693b-47e2-bd51-414379cf1016",
+  "name": "Beast Within",
+  "layout": "normal",
+  "mana_cost": "{2}{G}",
+  "cmc": 3,
+  "type_line": "Instant",
+  "oracle_text": "Destroy target permanent. Its controller creates a 3/3 green Beast creature token.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "fb8d8106-b9bd-405c-886e-72fc301c65e1",
+  "oracle_id": "07a0cba9-8768-4fd9-a3d5-b0f83b4bf8e8",
+  "name": "Chaos Warp",
+  "layout": "normal",
+  "mana_cost": "{2}{R}",
+  "cmc": 3,
+  "type_line": "Instant",
+  "oracle_text": "The owner of target permanent shuffles it into their library, then reveals the top card of their library. If it's a permanent card, they put it onto the battlefield.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "4f616706-ec97-4923-bb1e-11a69fbaa1f8",
+  "oracle_id": "cc187110-1148-4090-bbb8-e205694a39f5",
+  "name": "Counterspell",
+  "layout": "normal",
+  "mana_cost": "{U}{U}",
+  "cmc": 2,
+  "type_line": "Instant",
+  "oracle_text": "Counter target spell.",
+  "colors": [
+   "U"
+  ],
+  "color_identity": [
+   "U"
+  ],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "fc70e127-ffc8-45ed-9ca3-7f9f926ac4d5",
+  "oracle_id": "fae37e28-e137-4177-b973-fa8b4dd8f409",
+  "name": "Generous Gift",
+  "layout": "normal",
+  "mana_cost": "{2}{W}",
+  "cmc": 3,
+  "type_line": "Instant",
+  "oracle_text": "Destroy target permanent. Its controller creates a 3/3 green Elephant creature token.",
+  "colors": [
+   "W"
+  ],
+  "color_identity": [
+   "W"
+  ],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "ccda5bda-5afd-4548-bd48-12c780bfa68b",
+  "oracle_id": "06692cd9-ac2f-4a32-8fd1-043ba3c0fe71",
+  "name": "Rapid Hybridization",
+  "layout": "normal",
+  "mana_cost": "{U}",
+  "cmc": 1,
+  "type_line": "Instant",
+  "oracle_text": "Destroy target creature. It can't be regenerated. That creature's controller creates a 3/3 green Frog Lizard creature token.",
+  "colors": [
+   "U"
+  ],
+  "color_identity": [
+   "U"
+  ],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "7673784e-db4b-43a1-8d55-1bb9fc1e284f",
+  "oracle_id": "4457ed35-7c10-48c8-9776-456485fdf070",
+  "name": "Lightning Bolt",
+  "layout": "normal",
+  "mana_cost": "{R}",
+  "cmc": 1,
+  "type_line": "Instant",
+  "oracle_text": "Lightning Bolt deals 3 damage to any target.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "aaf258fc-3ba4-4b83-bdbf-10a07e0b6c03",
+  "oracle_id": "ac10d218-f9a6-4058-9cda-a15ca1b0b7b5",
+  "name": "Assassin's Trophy",
+  "layout": "normal",
+  "mana_cost": "{B}{G}",
+  "cmc": 2,
+  "type_line": "Instant",
+  "oracle_text": "Destroy target permanent an opponent controls. Its controller may search their library for a basic land card, put it onto the battlefield, then shuffle.",
+  "colors": [
+   "B",
+   "G"
+  ],
+  "color_identity": [
+   "B",
+   "G"
+  ],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "2da5f3f8-5eef-498f-ba2c-2f3fbc3745aa",
+  "oracle_id": "0fd57894-b917-41c8-a394-360d1d31b236",
+  "name": "Ephemerate",
+  "layout": "normal",
+  "mana_cost": "{W}",
+  "cmc": 1,
+  "type_line": "Instant",
+  "oracle_text": "Exile target creature you control, then return it to the battlefield under its owner's control.\nRebound (If you cast this spell from your hand, exile it as it resolves. At the beginning of your next upkeep, you may cast this card from exile without paying its mana cost.)",
+  "colors": [
+   "W"
+  ],
+  "color_identity": [
+   "W"
+  ],
+  "keywords": [
+   "Rebound"
+  ],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "dfb7c4b9-f2f4-4d4e-baf2-86551c8150fe",
+  "oracle_id": "d75b9c82-1b49-4c3e-a1b5-aeef57d6644b",
+  "name": "Cyclonic Rift",
+  "layout": "normal",
+  "mana_cost": "{1}{U}",
+  "cmc": 2,
+  "type_line": "Instant",
+  "oracle_text": "Return target nonland permanent you don't control to its owner's hand.\nOverload {6}{U} (You may cast this spell for its overload cost. If you do, change \"target\" in its text to \"each.\")",
+  "colors": [
+   "U"
+  ],
+  "color_identity": [
+   "U"
+  ],
+  "keywords": [
+   "Overload"
+  ],
+  "game_changer": true,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "1eac116d-bc78-4585-8b97-2775c3d0bdb4",
+  "oracle_id": "34515b16-c9a4-4f98-8c77-416a7a523407",
+  "name": "Wrath of God",
+  "layout": "normal",
+  "mana_cost": "{2}{W}{W}",
+  "cmc": 4,
+  "type_line": "Sorcery",
+  "oracle_text": "Destroy all creatures. They can't be regenerated.",
+  "colors": [
+   "W"
+  ],
+  "color_identity": [
+   "W"
+  ],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "d3c0aac5-b9f1-4446-bfea-3e1dd1cf1f2f",
+  "oracle_id": "d57a8f0b-7989-4db5-8756-6f2690097252",
+  "name": "Damnation",
+  "layout": "normal",
+  "mana_cost": "{2}{B}{B}",
+  "cmc": 4,
+  "type_line": "Sorcery",
+  "oracle_text": "Destroy all creatures. They can't be regenerated.",
+  "colors": [
+   "B"
+  ],
+  "color_identity": [
+   "B"
+  ],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "7d4b1d44-126e-4987-9a9f-f0f9627a09cb",
+  "oracle_id": "7a2484a9-04fd-41a0-8224-610c1c07ed10",
+  "name": "Blasphemous Act",
+  "layout": "normal",
+  "mana_cost": "{8}{R}",
+  "cmc": 9,
+  "type_line": "Sorcery",
+  "oracle_text": "This spell costs {1} less to cast for each creature on the battlefield.\nBlasphemous Act deals 13 damage to each creature.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "1df2c2a6-94a9-4365-9bd5-dd5f2854c562",
+  "oracle_id": "afaef788-34d1-460b-b884-9d7ae6ddeb18",
+  "name": "Toxic Deluge",
+  "layout": "normal",
+  "mana_cost": "{2}{B}",
+  "cmc": 3,
+  "type_line": "Sorcery",
+  "oracle_text": "As an additional cost to cast this spell, pay X life.\nAll creatures get -X/-X until end of turn.",
+  "colors": [
+   "B"
+  ],
+  "color_identity": [
+   "B"
+  ],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "a31ffc9e-d21b-4a8f-ac67-695e38e09e3b",
+  "oracle_id": "09cc8709-fe10-472a-b05c-e89f3523018d",
+  "name": "Austere Command",
+  "layout": "normal",
+  "mana_cost": "{4}{W}{W}",
+  "cmc": 6,
+  "type_line": "Sorcery",
+  "oracle_text": "Choose two —\n• Destroy all artifacts.\n• Destroy all enchantments.\n• Destroy all creatures with mana value 3 or less.\n• Destroy all creatures with mana value 4 or greater.",
+  "colors": [
+   "W"
+  ],
+  "color_identity": [
+   "W"
+  ],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "b11037bc-e719-461e-a89e-9c026dfd9fd4",
+  "oracle_id": "fdd94383-b573-439a-8e1c-925af887c5a6",
+  "name": "Evacuation",
+  "layout": "normal",
+  "mana_cost": "{3}{U}{U}",
+  "cmc": 5,
+  "type_line": "Instant",
+  "oracle_text": "Return all creatures to their owners' hands.",
+  "colors": [
+   "U"
+  ],
+  "color_identity": [
+   "U"
+  ],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "114d2180-093b-4838-97ad-badbc8ee50b0",
+  "oracle_id": "4eb813fd-2d5a-4b02-8193-662681ef4e7d",
+  "name": "Farewell",
+  "layout": "normal",
+  "mana_cost": "{4}{W}{W}",
+  "cmc": 6,
+  "type_line": "Sorcery",
+  "oracle_text": "Choose one or more —\n• Exile all artifacts.\n• Exile all creatures.\n• Exile all enchantments.\n• Exile all graveyards.",
+  "colors": [
+   "W"
+  ],
+  "color_identity": [
+   "W"
+  ],
+  "keywords": [],
+  "game_changer": true,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "752bf493-5839-47e8-95f2-6d8201907428",
+  "oracle_id": "1573f7f9-672c-421a-b1ac-3d0d8aea59ca",
+  "name": "Tormod's Crypt",
+  "layout": "normal",
+  "mana_cost": "{0}",
+  "cmc": 0,
+  "type_line": "Artifact",
+  "oracle_text": "{T}, Sacrifice this artifact: Exile target player's graveyard.",
+  "colors": [],
+  "color_identity": [],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "a73297d2-580c-4174-a427-265f6916d09f",
+  "oracle_id": "0895c9b7-ae7d-4bb3-af17-3b75deb50a25",
+  "name": "Command Tower",
+  "layout": "normal",
+  "mana_cost": "",
+  "cmc": 0,
+  "type_line": "Land",
+  "oracle_text": "{T}: Add one mana of any color in your commander's color identity.",
+  "colors": [],
+  "color_identity": [],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "2e781bfd-f8cb-4d20-b977-4359f3a21311",
+  "oracle_id": "b34bb2dc-c1af-4d77-b0b3-a0fb342a5fc6",
+  "name": "Forest",
+  "layout": "normal",
+  "mana_cost": "",
+  "cmc": 0,
+  "type_line": "Basic Land — Forest",
+  "oracle_text": "({T}: Add {G}.)",
+  "colors": [],
+  "color_identity": [
+   "G"
+  ],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "13caa07e-3b72-4ee2-92c6-f119d02341f9",
+  "oracle_id": "c23e5b80-08d2-4e24-9908-fe2aa4f30f6f",
+  "name": "Reliquary Tower",
+  "layout": "normal",
+  "mana_cost": "",
+  "cmc": 0,
+  "type_line": "Land",
+  "oracle_text": "You have no maximum hand size.\n{T}: Add {C}.",
+  "colors": [],
+  "color_identity": [],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "55b5b094-9d2d-4d96-b90c-78fecdae725a",
+  "oracle_id": "04b7362d-0490-4cb0-b5d7-2a7732f659ce",
+  "name": "Bojuka Bog",
+  "layout": "normal",
+  "mana_cost": "",
+  "cmc": 0,
+  "type_line": "Land",
+  "oracle_text": "This land enters tapped.\nWhen this land enters, exile target player's graveyard.\n{T}: Add {B}.",
+  "colors": [],
+  "color_identity": [
+   "B"
+  ],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "c470539a-9cc7-4175-8f7c-c982b6072b6d",
+  "oracle_id": "6ec2a242-9068-4ee2-8ac8-8341cc570f56",
+  "name": "Emeria's Call // Emeria, Shattered Skyclave",
+  "layout": "modal_dfc",
+  "cmc": 7,
+  "type_line": "Sorcery // Land",
+  "color_identity": [
+   "W"
+  ],
+  "keywords": [],
+  "game_changer": false,
+  "card_faces": [
+   {
+    "name": "Emeria's Call",
+    "mana_cost": "{4}{W}{W}{W}",
+    "type_line": "Sorcery",
+    "oracle_text": "Create two 4/4 white Angel Warrior creature tokens with flying. Non-Angel creatures you control gain indestructible until your next turn.",
+    "colors": [
+     "W"
+    ]
+   },
+   {
+    "name": "Emeria, Shattered Skyclave",
+    "mana_cost": "",
+    "type_line": "Land",
+    "oracle_text": "As this land enters, you may pay 3 life. If you don't, it enters tapped.\n{T}: Add {W}.",
+    "colors": []
+   }
+  ],
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "bc7239ea-f8aa-4a6f-87bd-c35359635673",
+  "oracle_id": "78301998-fd9b-4cd5-afad-dbcb43cac2a7",
+  "name": "Shatterskull Smashing // Shatterskull, the Hammer Pass",
+  "layout": "modal_dfc",
+  "cmc": 2,
+  "type_line": "Sorcery // Land",
+  "color_identity": [
+   "R"
+  ],
+  "keywords": [],
+  "game_changer": false,
+  "card_faces": [
+   {
+    "name": "Shatterskull Smashing",
+    "mana_cost": "{X}{R}{R}",
+    "type_line": "Sorcery",
+    "oracle_text": "Shatterskull Smashing deals X damage divided as you choose among up to two target creatures and/or planeswalkers. If X is 6 or more, Shatterskull Smashing deals twice X damage divided as you choose among them instead.",
+    "colors": [
+     "R"
+    ]
+   },
+   {
+    "name": "Shatterskull, the Hammer Pass",
+    "mana_cost": "",
+    "type_line": "Land",
+    "oracle_text": "As this land enters, you may pay 3 life. If you don't, it enters tapped.\n{T}: Add {R}.",
+    "colors": []
+   }
+  ],
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "75f47b6e-9557-4853-b8d6-7602a91c59a7",
+  "oracle_id": "104ea189-14cd-420f-afdc-57b0f827ab8e",
+  "name": "Relentless Rats",
+  "layout": "normal",
+  "mana_cost": "{1}{B}{B}",
+  "cmc": 3,
+  "type_line": "Creature — Rat",
+  "oracle_text": "This creature gets +1/+1 for each other creature on the battlefield named Relentless Rats.\nA deck can have any number of cards named Relentless Rats.",
+  "colors": [
+   "B"
+  ],
+  "color_identity": [
+   "B"
+  ],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "464adbae-70ea-48e1-b8ae-b404766f7a5a",
+  "oracle_id": "526ca4a9-3f50-4f7a-8169-2bda95792401",
+  "name": "Seven Dwarves",
+  "layout": "normal",
+  "mana_cost": "{1}{R}",
+  "cmc": 2,
+  "type_line": "Creature — Dwarf",
+  "oracle_text": "This creature gets +1/+1 for each other creature named Seven Dwarves you control.\nA deck can have up to seven cards named Seven Dwarves.",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "4d960186-4559-4af0-bd22-63baa15f8939",
+  "oracle_id": "2c63e4e1-89d2-4bc6-a232-94e75c4b1c8a",
+  "name": "Mana Crypt",
+  "layout": "normal",
+  "mana_cost": "{0}",
+  "cmc": 0,
+  "type_line": "Artifact",
+  "oracle_text": "At the beginning of your upkeep, flip a coin. If you lose the flip, this artifact deals 3 damage to you.\n{T}: Add {C}{C}.",
+  "colors": [],
+  "color_identity": [],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "banned"
+  }
+ },
+ {
+  "id": "f2c4f80e-84a0-463b-82c3-5c6503809351",
+  "oracle_id": "01546b7d-a233-4176-8843-d732074dc5b6",
+  "name": "Doubling Season",
+  "layout": "normal",
+  "mana_cost": "{4}{G}",
+  "cmc": 5,
+  "type_line": "Enchantment",
+  "oracle_text": "If an effect would create one or more tokens under your control, it creates twice that many of those tokens instead.\nIf an effect would put one or more counters on a permanent you control, it puts twice that many of those counters on that permanent instead.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "keywords": [],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "276f5cee-a501-4658-bd4d-7a044bf1ccbc",
+  "oracle_id": "8c52bd39-0586-48ca-b263-17210cf9feb6",
+  "name": "Craterhoof Behemoth",
+  "layout": "normal",
+  "mana_cost": "{5}{G}{G}{G}",
+  "cmc": 8,
+  "type_line": "Creature — Beast",
+  "oracle_text": "Haste\nWhen this creature enters, creatures you control gain trample and get +X/+X until end of turn, where X is the number of creatures you control.",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "keywords": [
+   "Haste"
+  ],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "d0d33d52-3d28-4635-b985-51e126289259",
+  "oracle_id": "7e6b9b59-cd68-4e3c-827b-38833c92d6eb",
+  "name": "Atraxa, Praetors' Voice",
+  "layout": "normal",
+  "mana_cost": "{G}{W}{U}{B}",
+  "cmc": 4,
+  "type_line": "Legendary Creature — Phyrexian Angel Horror",
+  "oracle_text": "Flying, vigilance, deathtouch, lifelink\nAt the beginning of your end step, proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+  "colors": [
+   "B",
+   "G",
+   "U",
+   "W"
+  ],
+  "color_identity": [
+   "B",
+   "G",
+   "U",
+   "W"
+  ],
+  "keywords": [
+   "Deathtouch",
+   "Flying",
+   "Lifelink",
+   "Vigilance",
+   "Proliferate"
+  ],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "21e27b91-c7f1-4709-aa0d-8b5d81b22a0a",
+  "oracle_id": "3d867016-2601-4a37-a73d-308898d3bd37",
+  "name": "Thrasios, Triton Hero",
+  "layout": "normal",
+  "mana_cost": "{G}{U}",
+  "cmc": 2,
+  "type_line": "Legendary Creature — Merfolk Wizard",
+  "oracle_text": "{4}: Scry 1, then reveal the top card of your library. If it's a land card, put it onto the battlefield tapped. Otherwise, draw a card.\nPartner (You can have two commanders if both have partner.)",
+  "colors": [
+   "G",
+   "U"
+  ],
+  "color_identity": [
+   "G",
+   "U"
+  ],
+  "keywords": [
+   "Partner",
+   "Scry"
+  ],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "bc7cbe9b-324e-42b8-94e2-36e91cb32163",
+  "oracle_id": "d15642e4-e61c-4d29-af48-de837991245e",
+  "name": "Tymna the Weaver",
+  "layout": "normal",
+  "mana_cost": "{1}{W}{B}",
+  "cmc": 3,
+  "type_line": "Legendary Creature — Human Cleric",
+  "oracle_text": "Lifelink\nAt the beginning of each of your postcombat main phases, you may pay X life, where X is the number of opponents that were dealt combat damage this turn. If you do, draw X cards.\nPartner (You can have two commanders if both have partner.)",
+  "colors": [
+   "B",
+   "W"
+  ],
+  "color_identity": [
+   "B",
+   "W"
+  ],
+  "keywords": [
+   "Lifelink",
+   "Partner"
+  ],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "dfe0daf8-43da-484b-baa1-76f8313c5a0c",
+  "oracle_id": "d2766fd7-5cf9-4037-9f34-9ae3982c613a",
+  "name": "Wilson, Refined Grizzly",
+  "layout": "normal",
+  "mana_cost": "{1}{G}",
+  "cmc": 2,
+  "type_line": "Legendary Creature — Bear Warrior",
+  "oracle_text": "This spell can't be countered.\nReach, vigilance, trample\nWard {2} (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)\nChoose a Background (You can have a Background as a second commander.)",
+  "colors": [
+   "G"
+  ],
+  "color_identity": [
+   "G"
+  ],
+  "keywords": [
+   "Reach",
+   "Vigilance",
+   "Choose a background",
+   "Trample",
+   "Ward"
+  ],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "e0a64924-068e-483f-91a6-d450b67b3c75",
+  "oracle_id": "095dabda-4570-4764-8d62-4a29eb19d3e6",
+  "name": "Sophina, Spearsage Deserter",
+  "layout": "normal",
+  "mana_cost": "{2}{R}{W}",
+  "cmc": 4,
+  "type_line": "Legendary Creature — Human Soldier",
+  "oracle_text": "Menace\nWhenever Sophina, Spearsage Deserter attacks, investigate once for each nontoken attacking creature. (To investigate, create a Clue token. It's an artifact with \"{2}, Sacrifice this artifact: Draw a card.\")\nPartner—Friends forever (You can have two commanders if both have this ability.)",
+  "colors": [
+   "R",
+   "W"
+  ],
+  "color_identity": [
+   "R",
+   "W"
+  ],
+  "keywords": [
+   "Investigate",
+   "Partner",
+   "Menace"
+  ],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "a4fab67f-00c2-4125-9262-d21a29411797",
+  "oracle_id": "584cee10-f18c-4633-95cc-f2e7a11841ac",
+  "name": "Rograkh, Son of Rohgahh",
+  "layout": "normal",
+  "mana_cost": "{0}",
+  "cmc": 0,
+  "type_line": "Legendary Creature — Kobold Warrior",
+  "oracle_text": "First strike, menace, trample\nPartner (You can have two commanders if both have partner.)",
+  "colors": [
+   "R"
+  ],
+  "color_identity": [
+   "R"
+  ],
+  "keywords": [
+   "First strike",
+   "Partner",
+   "Trample",
+   "Menace"
+  ],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ },
+ {
+  "id": "1925dc45-4dee-4772-aa16-3b4ca54be6c7",
+  "oracle_id": "0efb0d7e-dea0-4817-a243-15066e9ef333",
+  "name": "Grist, the Hunger Tide",
+  "layout": "normal",
+  "mana_cost": "{1}{B}{G}",
+  "cmc": 3,
+  "type_line": "Legendary Planeswalker — Grist",
+  "oracle_text": "As long as Grist isn't on the battlefield, it's a 1/1 Insect creature in addition to its other types.\n+1: Create a 1/1 black and green Insect creature token, then mill a card. If an Insect card was milled this way, put a loyalty counter on Grist and repeat this process.\n−2: You may sacrifice a creature. When you do, destroy target creature or planeswalker.\n−5: Each opponent loses life equal to the number of creature cards in your graveyard.",
+  "colors": [
+   "B",
+   "G"
+  ],
+  "color_identity": [
+   "B",
+   "G"
+  ],
+  "keywords": [
+   "Mill"
+  ],
+  "game_changer": false,
+  "legalities": {
+   "commander": "legal"
+  }
+ }
+]
