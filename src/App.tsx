@@ -32,6 +32,8 @@ export default function App() {
   const [showGhosts, setShowGhosts] = useState(true);
   const [openName, setOpenName] = useState<string | null>(null);
   const [exporting, setExporting] = useState(false);
+  const [searchRequest, setSearchRequest] = useState<{ text: string; n: number }>();
+  const runSearch = (text: string) => setSearchRequest((r) => ({ text, n: (r?.n ?? 0) + 1 }));
 
   const validation = useMemo(() => validateDeck(deck), [deck]);
   const inDeck = useMemo(() => new Map(deck.cards.map((c) => [c.card.name, c.qty])), [deck.cards]);
@@ -96,6 +98,7 @@ export default function App() {
             flags={validation.flags}
             onSet={api.setCommander}
             onOpen={setOpenName}
+            onSearch={runSearch}
           />
 
           <div className="add-cards">
@@ -106,6 +109,7 @@ export default function App() {
               onPick={api.addCard}
               inDeck={inDeck}
               showCategory
+              request={searchRequest}
             />
           </div>
 

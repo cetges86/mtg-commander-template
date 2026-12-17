@@ -3,6 +3,7 @@ import { imageFor } from '../lib/cardText';
 import { allowsSecondCommander, pairingAbility } from '../lib/rules';
 import { CardSearch } from './CardSearch';
 import { ColorPips } from './Mana';
+import { CommanderIdeas } from './CommanderIdeas';
 
 interface Props {
   commanders: Card[];
@@ -10,6 +11,7 @@ interface Props {
   flags: Map<string, string[]>;
   onSet: (card: Card, slot: 0 | 1) => void;
   onOpen: (name: string) => void;
+  onSearch: (query: string) => void;
 }
 
 /** Scryfall query for cards that can pair with the given commander. */
@@ -25,7 +27,7 @@ function partnerQuery(c: Card): string {
   return 'is:commander';
 }
 
-export function CommanderPanel({ commanders, colorIdentity, flags, onSet, onOpen }: Props) {
+export function CommanderPanel({ commanders, colorIdentity, flags, onSet, onOpen, onSearch }: Props) {
   if (commanders.length === 0) {
     return (
       <section className="commander-empty">
@@ -73,6 +75,7 @@ export function CommanderPanel({ commanders, colorIdentity, flags, onSet, onOpen
             />
           </div>
         )}
+        <CommanderIdeas commanders={commanders} colorIdentity={colorIdentity} onSearch={onSearch} />
       </div>
     </section>
   );

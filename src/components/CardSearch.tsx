@@ -16,9 +16,11 @@ interface Props {
   inDeck?: Map<string, number>;
   showCategory?: boolean;
   autoFocus?: boolean;
+  /** Set from outside to fill in and run a search (n changes on every request). */
+  request?: { text: string; n: number };
 }
 
-export function CardSearch({ baseQuery, identityQuery, placeholder, onPick, inDeck, showCategory, autoFocus }: Props) {
+export function CardSearch({ baseQuery, identityQuery, placeholder, onPick, inDeck, showCategory, autoFocus, request }: Props) {
   const [text, setText] = useState('');
   const [onlyLegal, setOnlyLegal] = useState(true);
   const [inIdentity, setInIdentity] = useState(true);
@@ -31,6 +33,16 @@ export function CardSearch({ baseQuery, identityQuery, placeholder, onPick, inDe
   /** The text the current results belong to; results for older text can't be clicked. */
   const [resultsFor, setResultsFor] = useState('');
   const root = useRef<HTMLDivElement>(null);
+  const input = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    if (!request) return;
+    setText(request.text);
+    setLastAdded(null);
+    setOpen(true);
+    root.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    input.current?.focus({ preventScroll: true });
+  }, [request]);
 
   useEffect(() => {
     const q = text.trim();
@@ -40,7 +52,8 @@ export function CardSearch({ baseQuery, identityQuery, placeholder, onPick, inDe
       setError(null);
       return;
     }
-    const parts = [q, baseQuery, 'game:paper'];
+    // Parentheses keep an "or" in the user's text from escaping the filters added after it.
+    const parts = [`(${q})`, baseQuery, 'game:paper'];
     if (onlyLegal) parts.push('legal:commander');
     if (identityQuery && inIdentity) parts.push(identityQuery);
     const controller = new AbortController();
@@ -84,6 +97,7 @@ export function CardSearch({ baseQuery, identityQuery, placeholder, onPick, inDe
     <div className="search" ref={root}>
       <div className="search-bar">
         <input
+          ref={input}
           type="search"
           value={text}
           autoFocus={autoFocus}
