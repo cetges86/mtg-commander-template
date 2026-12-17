@@ -21,6 +21,8 @@ The template is only a guideline. Going over or under a range is shown for infor
 - **Format checks:** banned cards, cards that aren't legal, cards outside the color identity, singleton violations (basic lands, Relentless Rats and Seven Dwarves are handled), deck size, commander eligibility and partner pairing.
 - Group by template, card type, color or mana value. Sort by mana value, name, color or type. Switch between stacks, grid and list views.
 - Mana curve and card-type breakdown.
+- Ideas for the chosen commander: a link to its EDHREC page and one-click searches for its themes (tribes, counters, tokens, sacrifice, …) and for staples by role.
+- A **Decks** pane for working on several decks at once: switch between them, create, duplicate and delete. Each shows its commander, colors, card count and last edit.
 - Decks are saved in the browser (localStorage). Export a decklist as text: copy it to the clipboard or download a `.txt` file.
 
 ## Development

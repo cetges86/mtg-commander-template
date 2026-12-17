@@ -1,8 +1,9 @@
+import type { ReactNode } from 'react';
 import type { Deck } from '../types';
 import type { Validation } from '../lib/rules';
 import { PRIMARY_TYPES, primaryType } from '../lib/cardText';
 
-export function Sidebar({ deck, validation }: { deck: Deck; validation: Validation }) {
+export function Sidebar({ deck, validation, children }: { deck: Deck; validation: Validation; children?: ReactNode }) {
   const spells = deck.cards.filter((c) => primaryType(c.card) !== 'Land');
   const curve = Array.from({ length: 8 }, (_, mv) =>
     spells.filter((c) => (mv === 7 ? c.card.cmc >= 7 : c.card.cmc === mv)).reduce((n, c) => n + c.qty, 0),
@@ -20,6 +21,7 @@ export function Sidebar({ deck, validation }: { deck: Deck; validation: Validati
 
   return (
     <aside className="sidebar">
+      {children}
       <section className="side-card">
         <h3>Format checks</h3>
         {problems.length === 0 ? (

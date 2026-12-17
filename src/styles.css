@@ -369,8 +369,11 @@ main { min-width: 0; display: flex; flex-direction: column; gap: 18px; }
 .mana-sep { color: var(--text-3); margin: 0 3px; }
 
 /* ---------- Sidebar ---------- */
-.sidebar { display: flex; flex-direction: column; gap: 14px; position: sticky; top: 76px; }
-@media (max-width: 1000px) { .sidebar { position: static; } }
+.sidebar {
+  display: flex; flex-direction: column; gap: 14px; position: sticky; top: 76px;
+  max-height: calc(100vh - 92px); overflow-y: auto; scrollbar-width: thin; padding-bottom: 2px;
+}
+@media (max-width: 1000px) { .sidebar { position: static; max-height: none; } }
 .side-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; }
 .side-card h3 { font-size: 0.85rem; margin-bottom: 10px; }
 .ok-text { color: var(--green-text); margin: 0 0 8px; font-weight: 500; font-size: 0.85rem; }
@@ -390,6 +393,34 @@ main { min-width: 0; display: flex; flex-direction: column; gap: 18px; }
 .type-table td { padding: 5px 0; border-bottom: 1px solid var(--surface-2); color: var(--text-2); }
 .type-table tr:last-child td { border-bottom: 0; }
 .type-table td:last-child { text-align: right; font-variant-numeric: tabular-nums; color: var(--text); font-weight: 500; }
+
+/* Saved decks */
+.side-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+.side-head h3 { margin: 0; display: flex; align-items: center; gap: 6px; }
+.count { font-size: 0.72rem; font-weight: 500; color: var(--text-3); background: var(--surface-2); padding: 0 6px; border-radius: 999px; }
+.btn.small { height: 28px; padding: 0 8px; font-size: 0.8rem; }
+.deck-list ul { list-style: none; margin: 0 -6px; padding: 0; display: flex; flex-direction: column; gap: 2px; max-height: 300px; overflow-y: auto; }
+.deck-list li { position: relative; border-radius: 10px; }
+.deck-list li:hover { background: var(--surface-2); }
+.deck-list li.active { background: var(--accent-soft); }
+.deck-item {
+  display: flex; align-items: center; gap: 10px; width: 100%; padding: 6px; padding-right: 64px;
+  border: 0; background: none; cursor: pointer; text-align: left; border-radius: 10px;
+}
+.deck-thumb {
+  flex-shrink: 0; width: 38px; height: 38px; border-radius: 8px; display: grid; place-items: center;
+  background: var(--surface-3) center 25% / cover no-repeat; color: var(--text-3); font-weight: 600;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.06);
+}
+.deck-meta { min-width: 0; display: flex; flex-direction: column; gap: 1px; }
+.deck-name { font-size: 0.85rem; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.deck-list li.active .deck-name { color: var(--accent-text); font-weight: 600; }
+.deck-sub { display: flex; align-items: center; gap: 6px; font-size: 0.72rem; color: var(--text-3); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.deck-sub .complete { color: var(--green-text); font-weight: 600; }
+.deck-actions { position: absolute; right: 4px; top: 50%; transform: translateY(-50%); display: flex; opacity: 0; transition: opacity 0.12s; }
+.deck-list li:hover .deck-actions, .deck-actions:focus-within { opacity: 1; }
+.deck-actions .icon-btn { width: 28px; height: 28px; }
+.icon-btn.danger:hover { color: var(--red-text); background: var(--red-soft); }
 
 /* ---------- Dialogs ---------- */
 .modal-backdrop {

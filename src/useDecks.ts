@@ -50,11 +50,22 @@ export function useDecks() {
       setState((s) => ({ decks: [...s.decks, d], activeId: d.id }));
     },
     renameDeck: (name: string) => updateDeck((d) => ({ ...d, name })),
-    deleteDeck: () =>
+    /** Delete a deck (the open one by default). Deleting the last deck leaves a fresh empty one. */
+    deleteDeck: (id: string = deck.id) =>
       setState((s) => {
-        const rest = s.decks.filter((d) => d.id !== deck.id);
+        const rest = s.decks.filter((d) => d.id !== id);
         const decks = rest.length ? rest : [newDeck()];
-        return { decks, activeId: decks[0].id };
+        const activeId = decks.some((d) => d.id === s.activeId) ? s.activeId : decks[0].id;
+        return { decks, activeId };
+      }),
+    /** Copy a deck and open the copy. */
+    duplicateDeck: (id: string) =>
+      setState((s) => {
+        const source = s.decks.find((d) => d.id === id);
+        if (!source) return s;
+        const copy = { ...newDeck(`${source.name || 'Untitled deck'} (copy)`), commanders: source.commanders, cards: source.cards };
+        const at = s.decks.indexOf(source) + 1;
+        return { decks: [...s.decks.slice(0, at), copy, ...s.decks.slice(at)], activeId: copy.id };
       }),
 
     setCommander: (card: Card, slot: 0 | 1) =>

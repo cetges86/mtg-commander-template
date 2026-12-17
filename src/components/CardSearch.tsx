@@ -65,7 +65,6 @@ export function CardSearch({ baseQuery, identityQuery, placeholder, onPick, inDe
         setResultsFor(text);
         setTotal(r.total);
         setError(null);
-        setOpen(true);
       } catch (e) {
         if ((e as Error).name !== 'AbortError') setError((e as Error).message);
       } finally {
@@ -105,6 +104,8 @@ export function CardSearch({ baseQuery, identityQuery, placeholder, onPick, inDe
           onChange={(e) => {
             setText(e.target.value);
             setLastAdded(null);
+            // Open on typing only: a filter change re-running the search shouldn't pop results open.
+            setOpen(true);
           }}
           onFocus={() => results.length && setOpen(true)}
           onKeyDown={(e) => e.key === 'Escape' && setOpen(false)}

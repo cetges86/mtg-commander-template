@@ -11,6 +11,7 @@ import { Sidebar } from './components/Sidebar';
 import { CardModal } from './components/CardModal';
 import { ExportModal } from './components/ExportModal';
 import { Icon } from './components/Icon';
+import { DeckList } from './components/DeckList';
 
 const GROUPS: { id: GroupBy; label: string }[] = [
   { id: 'template', label: 'Template' },
@@ -102,6 +103,7 @@ export default function App() {
             aria-label="Deck name"
           />
           <CommanderPanel
+            key={`commander-${deck.id}`}
             commanders={deck.commanders}
             colorIdentity={validation.colorIdentity}
             flags={validation.flags}
@@ -112,6 +114,7 @@ export default function App() {
 
           <div className="add-cards">
             <CardSearch
+              key={`search-${deck.id}`}
               baseQuery=""
               identityQuery={deck.commanders.length ? identityFilter(validation.colorIdentity) : undefined}
               placeholder="Add cards: search by name or Scryfall syntax"
@@ -177,7 +180,16 @@ export default function App() {
             onMove={api.moveCard}
           />
         </main>
-        <Sidebar deck={deck} validation={validation} />
+        <Sidebar deck={deck} validation={validation}>
+          <DeckList
+            decks={api.decks}
+            activeId={deck.id}
+            onSelect={api.selectDeck}
+            onCreate={api.createDeck}
+            onDuplicate={api.duplicateDeck}
+            onDelete={api.deleteDeck}
+          />
+        </Sidebar>
       </div>
 
       <footer className="site-footer">
